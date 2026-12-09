@@ -141,6 +141,7 @@ ul li strong {
 
 .publications li > strong:first-child,
 .publications li > strong:first-child a {
+    color: var(--accent);
     font-weight: 400;
 }
 
